@@ -21,6 +21,16 @@
     .doc table.kv tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
     .doc table.kv td { display: block; width: auto !important; padding: 2px 0; border: 0; }
   }
+  /* Subkategorien-Tabellen (seit v0.8): auf dem Handy als Karten. */
+  .doc table.sub { min-width: 0; }
+  .doc table.sub td:first-child { width: 30%; }
+  .doc table.sub p.sd { font-size: 13px; color: var(--muted, inherit); margin-top: 4px; }
+  @media (max-width: 720px) {
+    .doc table.sub tr:first-child { display: none; }
+    .doc table.sub tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .doc table.sub td { display: block; width: auto !important; padding: 3px 0; border: 0; }
+    .doc table.sub td:not(:first-child)::before { content: attr(data-l); display: block; font-size: 11px; letter-spacing: .02em; opacity: .7; }
+  }
   .doc section { scroll-margin-top: 80px; }
   .doc h2.ih { font-size: 19px; margin-top: 38px; }
   .doc section:first-of-type h2.ih { margin-top: 18px; }
@@ -40,7 +50,7 @@
       <span class="glyph"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16M4 12h10M4 19h7"/><circle cx="18" cy="17" r="3"/></svg></span>
       Kategorienhandbuch
     </div>
-    <div class="legend"><span class="chip mid">v0.7 · 23.11.2026</span></div>
+    <div class="legend"><span class="chip mid">v0.8 · 02.12.2026</span></div>
   </div>
 </div>
 
@@ -52,7 +62,7 @@
   </header>
 
   <article class="doc">
-<p class="im">Stand v0.7 vom 23.11.2026, abgestimmt auf den <a href="2026-11-e1-leitfaden-lehrpersonen.html">Leitfaden Lehrpersonen v0.7</a> und den <a href="2026-11-e1-leitfaden-gruppeninterview.html">Leitfaden Gruppeninterview v0.6c</a>. Gerüst vor der Erhebung: Definitionen, Abgrenzungen und Codierhilfen stehen, Ankerbeispiele folgen nach der ersten Welle. Die Seite bildet die Arbeitsfassung im privaten Ordner ab; Verweise auf interne Dateien sind durch Links ersetzt.</p>
+<p class="im">Stand v0.8 vom 02.12.2026, abgestimmt auf den <a href="2026-11-e1-leitfaden-lehrpersonen.html">Leitfaden Lehrpersonen v0.7</a> und den <a href="2026-11-e1-leitfaden-gruppeninterview.html">Leitfaden Gruppeninterview v0.6c</a>. Gerüst vor der Erhebung: Seit v0.8 hat jede Subkategorie eine eigene Definition nach dem Schema von Kuckartz und Rädiker (2022, S. 66): Beschreibung, Anwendung („wird codiert, wenn …“), Beispiel und Abgrenzung. Die Beispiele sind konstruiert und mit <em>(k)</em> gekennzeichnet, was Kuckartz und Rädiker ausdrücklich zulassen; Ankerbeispiele aus dem Material folgen nach der ersten Welle. Die Seite bildet die Arbeitsfassung im privaten Ordner ab; Verweise auf interne Dateien sind durch Links ersetzt.</p>
 
 <div class="box">
 <p class="il">Auf einen Blick</p>
@@ -83,7 +93,8 @@
 <tr><td><p><strong>Codiereinheit</strong></p></td><td><p>eine Sinneinheit: mindestens ein vollständiger Gedanke, ohne Umfeld verständlich. Bei Gruppen gehört die Aushandlung dazu, wenn sie Teil des Gedankens ist</p></td></tr>
 <tr><td><p><strong>Mehrfach&shy;codierung</strong></p></td><td><p>erlaubt, wenn eine Stelle zwei Hauptkategorien trägt (typisch K2 und K3)</p></td></tr>
 <tr><td><p><strong>Kern-ID</strong></p></td><td><p>Pflicht: Jede codierte Stelle trägt die ID ihrer Frage (L-, G-, F-). Darüber werden die drei Perspektiven nebeneinandergelegt</p></td></tr>
-<tr><td><p><strong>Nicht codiert</strong></p></td><td><p>Interviewerfragen, ausgeschlossene Stellen, Forschungstagebuch, Abdeckungsprotokoll und das <a href="2026-11-e1-probeinterview-lehrpersonen.html">Probeinterview</a>. Das Probeinterview liefert auch keine Ankerbeispiele</p></td></tr>
+<tr><td><p><strong>Interviewer&shy;fragen</strong> <em>(seit v0.7b)</em></p></td><td><p>werden mitcodiert, wenn die Antwort ohne sie nicht verständlich ist (etwa „Ja, eher schon“), sonst nicht (Kuckartz &amp; Rädiker, 2022, S. 136, Codierregel 3)</p></td></tr>
+<tr><td><p><strong>Nicht codiert</strong></p></td><td><p>Interviewerfragen, die zum Verständnis nicht nötig sind, ausgeschlossene Stellen, Forschungstagebuch, Abdeckungsprotokoll und das <a href="2026-11-e1-probeinterview-lehrpersonen.html">Probeinterview</a>. Das Probeinterview liefert auch keine Ankerbeispiele</p></td></tr>
 </table></div>
 
 <p class="il">Fünf Grundregeln</p>
@@ -105,8 +116,19 @@
 <div class="tw"><table class="it kv">
 <tr><td><p><strong>Definition</strong></p></td><td><p>Wie die App im Alltag verwendet wird: welche Bereiche, wann, wo, auf welchem Gerät, von wem. Routinen, eigene Umwege, Nichtnutzung, Parallelwege, Einstieg.</p></td></tr>
 <tr><td><p><strong>Abgrenzung</strong></p></td><td><p>Bewertungen der Nutzung → K3 oder K4. Zugeschriebene Veränderungen → K2. Vergleich mit früheren Systemen → K4.</p></td></tr>
-<tr><td><p><strong>Subkategorien</strong></p></td><td><p>K1.1 genutzte Bereiche · K1.2 Nichtnutzung · K1.3 Routinen · K1.4 eigene Umwege · K1.5 Parallelwege · K1.6 Einstieg · K1.7 Weg der Information in der Familie</p></td></tr>
 <tr><td><p><strong>Material</strong></p></td><td><p><span class="kid">L‑Alltag, L‑1a, L‑1c, L‑Kinderweg</span> · <span class="kid">G‑Nutzung, G‑Tricks</span>, Kartenaufgabe · <span class="kid">F‑Neues, F‑Eigenweg</span></p></td></tr>
+</table></div>
+<p class="il">Subkategorien</p>
+<div class="tw"><table class="it sub">
+<tr><th><p>Subkategorie</p></th><th><p>Wird codiert, wenn …</p></th><th><p>Beispiel <em>(k)</em></p></th><th><p>Abgrenzung</p></th></tr>
+<tr><td data-l="Subkategorie"><p><strong>K1.1 Genutzte Bereiche</strong></p><p class="sd">Welche Funktionen verwendet werden (Hausübungen, Mitteilungsheft, Termine, Erinnerungen, Abenteuer …).</p></td><td data-l="Wird codiert, wenn"><p>… ein Bereich als genutzt genannt oder beschrieben wird.</p></td><td data-l="Beispiel (konstruiert)"><p>„Ich schau eigentlich nur bei den Hausübungen rein.“</p></td><td data-l="Abgrenzung"><p>Bereich wird nicht genutzt → K1.2.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K1.2 Nichtnutzung</strong></p><p class="sd">Bereiche oder die App insgesamt, die nicht oder nicht mehr genutzt werden.</p></td><td data-l="Wird codiert, wenn"><p>… die Person sagt, dass sie etwas nicht nutzt, nicht kennt oder aufgehört hat.</p></td><td data-l="Beispiel (konstruiert)"><p>„Den Kalender hab ich nie aufgemacht.“</p></td><td data-l="Abgrenzung"><p>Grund ist eine Belastung → zusätzlich K3. Bewusste Grenze („ich schalte ab“) → K1.3, Memo „Grenze“.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K1.3 Routinen (Zeit, Ort, Gerät)</strong></p><p class="sd">Wann, wo und womit regelmäßig genutzt wird; feste Abläufe, auch selbst gesetzte Grenzen.</p></td><td data-l="Wird codiert, wenn"><p>… ein wiederkehrender Zeitpunkt, Ort, ein Gerät oder ein fester Ablauf genannt wird.</p></td><td data-l="Beispiel (konstruiert)"><p>„Abends am Handy, wenn die Kinder im Bett sind.“</p></td><td data-l="Abgrenzung"><p>Einmalige erste Erfahrung → K1.6.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K1.4 Eigene Umwege und Abwandlungen</strong></p><p class="sd">Nutzung abseits der vorgesehenen Funktionslogik: eigene Tricks, Workarounds.</p></td><td data-l="Wird codiert, wenn"><p>… die Person einen Ablauf schildert, den die App so nicht vorsieht.</p></td><td data-l="Beispiel (konstruiert)"><p>„Ich mach einen Screenshot und schick ihn meinem Mann.“</p></td><td data-l="Abgrenzung"><p>Anderer Kanal statt der App → K1.5. Ob es eine Abweichung ist, entscheidet die Auswertung.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K1.5 Parallelwege</strong></p><p class="sd">Informationen oder Kontakte, die weiter über andere Kanäle laufen (Messenger, Telefon, Zettel, SchoolFox, WebUntis).</p></td><td data-l="Wird codiert, wenn"><p>… ein anderer Weg neben der App beschrieben wird, ohne Vergleich mit der App.</p></td><td data-l="Beispiel (konstruiert)"><p>„Wichtiges klären wir trotzdem in der WhatsApp-Gruppe.“</p></td><td data-l="Abgrenzung"><p>Mit Vergleich → K4.2.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K1.6 Einstieg</strong></p><p class="sd">Erste Erfahrungen, Anmeldung, Eingewöhnung, Hilfe beim Start.</p></td><td data-l="Wird codiert, wenn"><p>… die Person über den Anfang der Nutzung spricht.</p></td><td data-l="Beispiel (konstruiert)"><p>„Am Anfang hab ich das Passwort dreimal vergessen.“</p></td><td data-l="Abgrenzung"><p>Technische Fehler unabhängig vom Start → K3.5.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K1.7 Weg der Information in der Familie</strong></p><p class="sd">Wer liest, wer weitergibt, welche Rolle das Kind hat (Grant, 2011, S. 297).</p></td><td data-l="Wird codiert, wenn"><p>… beschrieben wird, wie eine Information innerhalb der Familie weiterläuft.</p></td><td data-l="Beispiel (konstruiert)"><p>„Meine Tochter sagt mir, wenn was Neues drin ist.“</p></td><td data-l="Abgrenzung"><p>Wer zuhause kontrolliert oder begleitet → K2.4.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K1.0 Sonstiges</strong></p><p class="sd">Nutzungsbezogene Stellen ohne passende Subkategorie.</p></td><td data-l="Wird codiert, wenn"><p>… die Stelle zu K1 gehört, aber in K1.1 bis K1.7 nicht passt.</p></td><td data-l="Beispiel (konstruiert)"><p>–</p></td><td data-l="Abgrenzung"><p>Bei Häufung neue Subkategorie mit Memo.</p></td></tr>
 </table></div>
 <p class="il">Codierhilfen</p>
 <ul>
@@ -114,7 +136,7 @@
 <li><strong>K1.7 aus Sicht der Kinder:</strong> Im Gruppeninterview wird danach nicht gefragt (Schutzregel Mitteilungsheft). Codiert wird nur, was Kinder von sich aus ansprechen, ohne Inhalte aus dem Heft. Die Kinderseite kommt aus Eltern- und Lehrpersonensicht (Grant, 2011, S. 297).</li>
 <li><strong>Kartenaufgabe:</strong> Die Aushandlung wird codiert, das Foto der gelegten Karten nicht.</li>
 </ul>
-<p class="im">Ankerbeispiel: nach Erhebung 1</p>
+<p class="im">Ankerbeispiele aus dem Material: nach Erhebung 1. Die Beispiele oben sind konstruiert <em>(k)</em>.</p>
 </section>
 
 <section id="k2">
@@ -122,8 +144,16 @@
 <div class="tw"><table class="it kv">
 <tr><td><p><strong>Definition</strong></p></td><td><p>Veränderungen in <strong>Information, Absprachen oder Beteiligung</strong>, die die Befragten der App zuschreiben, positiv oder neutral.</p></td></tr>
 <tr><td><p><strong>Abgrenzung</strong></p></td><td><p>Negative Zuschreibungen und Belastungen → K3. Beschreibung ohne zugeschriebene Veränderung → K1.</p></td></tr>
-<tr><td><p><strong>Subkategorien</strong></p></td><td><p>K2.1 Information · K2.2 Absprachen und Fristen (Verbindlichkeit) · K2.3 Beteiligung · K2.4 Rollen zuhause</p></td></tr>
 <tr><td><p><strong>Material</strong></p></td><td><p><span class="kid">L‑Info, L‑2a+, L‑2b, L‑Selbst</span> · <span class="kid">G‑Hausübung, G‑2b</span> (G‑Beteiligung nur spontan) · <span class="kid">F‑Kontakt, F‑Bescheid, F‑Hausübung, F‑Gelingen</span></p></td></tr>
+</table></div>
+<p class="il">Subkategorien</p>
+<div class="tw"><table class="it sub">
+<tr><th><p>Subkategorie</p></th><th><p>Wird codiert, wenn …</p></th><th><p>Beispiel <em>(k)</em></p></th><th><p>Abgrenzung</p></th></tr>
+<tr><td data-l="Subkategorie"><p><strong>K2.1 Information</strong></p><p class="sd">Ob und wie Informationen ankommen; Menge und Art getrennt (Adams &amp; Christenson, 2000).</p></td><td data-l="Wird codiert, wenn"><p>… sich nach Aussage der Person verändert hat, was, wie viel oder wie rechtzeitig man erfährt.</p></td><td data-l="Beispiel (konstruiert)"><p>„Ich weiß jetzt einfach früher, wann Schularbeit ist.“</p></td><td data-l="Abgrenzung"><p>„Mehr Nachrichten“ ohne Bewertung → hier, Memo „Valenz offen“; mit Ärger oder Last → K3.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K2.2 Absprachen und Fristen</strong></p><p class="sd">Einhalten von Vereinbarungen und Fristen; wer erinnert, wer kontrolliert (Fachbegriff Verbindlichkeit, nur zur Codierung, nie in den Fragen).</p></td><td data-l="Wird codiert, wenn"><p>… eine Veränderung beim Einhalten der App zugeschrieben wird oder eine Lehrperson ihre eigene Rolle dabei beschreibt.</p></td><td data-l="Beispiel (konstruiert)"><p>„Die Hausübungen werden seltener vergessen.“</p></td><td data-l="Abgrenzung"><p>Rollen der Eltern zuhause → K2.4. Als Last beschrieben → K3 (vorerst K3.0).</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K2.3 Beteiligung</strong></p><p class="sd">Wer sich wie einbringt: Rückmeldungen, Kontakt, Mitgestaltung; Kontinuum nach Goodall und Montgomery (2014) als Dimension im Memo.</p></td><td data-l="Wird codiert, wenn"><p>… eine Veränderung darin zugeschrieben wird, wer sich wie beteiligt; bei Lehrpersonen auch Beobachtungen über Familien (Memo „Fremdbeschreibung“).</p></td><td data-l="Beispiel (konstruiert)"><p>„Ich hab der Lehrerin zum ersten Mal selbst geschrieben.“</p></td><td data-l="Abgrenzung"><p>Wer nicht erreicht wird → K3.4. Eigene Rolle zuhause → K2.4.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K2.4 Rollen zuhause</strong></p><p class="sd">Begleitung, Kontrolle, Selbstständigkeit; Suchraster nach Gonida und Cortina (2014).</p></td><td data-l="Wird codiert, wenn"><p>… die Person ihre <strong>eigene</strong> Rolle zuhause beschreibt und mit der App verbindet.</p></td><td data-l="Beispiel (konstruiert)"><p>„Ich kontrolliere jetzt weniger, er hakt selbst ab.“</p></td><td data-l="Abgrenzung"><p>Beschreibung fremder Familien → K2.3, Memo „Fremdbeschreibung, Rolle“.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K2.0 Sonstiges</strong></p><p class="sd">Zugeschriebene Veränderungen außerhalb von K2.1 bis K2.4.</p></td><td data-l="Wird codiert, wenn"><p>… eine Veränderung der App zugeschrieben wird, die nirgends passt.</p></td><td data-l="Beispiel (konstruiert)"><p>–</p></td><td data-l="Abgrenzung"><p>Bei Häufung neue Subkategorie mit Memo.</p></td></tr>
 </table></div>
 <p class="il">Codierhilfen</p>
 <ul>
@@ -140,7 +170,7 @@
 <ul>
 <li><strong>L-2b, wichtiger Kontakt (seit v0.6):</strong> Die Frage lässt den Weg offen. Kontakt außerhalb der App → K1.5, im Vergleich mit der App → K4.2, Anlass und Qualität → K2.1.</li>
 </ul>
-<p class="im">Ankerbeispiel: nach Erhebung 1</p>
+<p class="im">Ankerbeispiele aus dem Material: nach Erhebung 1. Die Beispiele oben sind konstruiert <em>(k)</em>.</p>
 </section>
 
 <section id="k3">
@@ -148,8 +178,18 @@
 <div class="tw"><table class="it kv">
 <tr><td><p><strong>Definition</strong></p></td><td><p>Schwierigkeiten, Mehraufwand, Druck, Ärger, Erreichbarkeit, Überforderung, Ausschluss, technische Grenzen und unerwünschte Folgen, die der App zugeschrieben werden.</p></td></tr>
 <tr><td><p><strong>Abgrenzung</strong></p></td><td><p>Kritik an Schule oder Hausübungen ohne App-Bezug → nicht codieren. Änderungswünsche → K4.5.</p></td></tr>
-<tr><td><p><strong>Subkategorien</strong></p></td><td><p>K3.1 Mehraufwand · K3.2 Druck und Vergleich (Flammen, Abenteuer) · K3.3 Erreichbarkeit · K3.4 Teilhabe und Ausschluss · K3.5 Technik · K3.6 Sichtbarkeit</p></td></tr>
 <tr><td><p><strong>Material</strong></p></td><td><p><span class="kid">L‑2a, L‑2c, L‑Sicht, L‑S2</span> · <span class="kid">G‑2a, G‑Dauerärger</span>, Check „wer was sieht“ · <span class="kid">F‑Misslingen</span></p></td></tr>
+</table></div>
+<p class="il">Subkategorien</p>
+<div class="tw"><table class="it sub">
+<tr><th><p>Subkategorie</p></th><th><p>Wird codiert, wenn …</p></th><th><p>Beispiel <em>(k)</em></p></th><th><p>Abgrenzung</p></th></tr>
+<tr><td data-l="Subkategorie"><p><strong>K3.1 Mehraufwand</strong></p><p class="sd">Zusätzliche Arbeit, Zeit oder Kontrolle durch die App.</p></td><td data-l="Wird codiert, wenn"><p>… die Person mehr Aufwand als Folge der App beschreibt.</p></td><td data-l="Beispiel (konstruiert)"><p>„Jetzt muss ich zwei Sachen kontrollieren statt einer.“</p></td><td data-l="Abgrenzung"><p>Aufwand durch fehlerhafte Technik → K3.5.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K3.2 Druck und Vergleich</strong></p><p class="sd">Druck durch Flammen, Abenteuer, Ranglisten oder Vergleich; hier wird auch „sozialer Druck“ aus dem Probeinterview geprüft.</p></td><td data-l="Wird codiert, wenn"><p>… Druck, Angst, Enttäuschung oder Konkurrenz im Zusammenhang mit Spielelementen oder Vergleich beschrieben wird.</p></td><td data-l="Beispiel (konstruiert)"><p>„Er war richtig fertig, weil seine Flamme weg war.“</p></td><td data-l="Abgrenzung"><p>Gesehenwerden ohne Vergleich → K3.6.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K3.3 Erreichbarkeit</strong></p><p class="sd">Nachrichten außerhalb der Unterrichtszeit und die vermuteten Erwartungen dahinter.</p></td><td data-l="Wird codiert, wenn"><p>… Erreichbarkeit als Last oder als Erwartung von außen beschrieben wird (Memo: von wem).</p></td><td data-l="Beispiel (konstruiert)"><p>„Um zehn am Abend kommt noch eine Nachricht.“</p></td><td data-l="Abgrenzung"><p>Moment ohne Last oder selbst gesetzte Grenze → K1.3. Forderung nach Regelung → zusätzlich K5.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K3.4 Teilhabe und Ausschluss</strong></p><p class="sd">Wer nicht mitkommt oder nicht erreicht wird; Ebenen digitalen Kapitals nach Ragnedda als Dimension im Memo.</p></td><td data-l="Wird codiert, wenn"><p>… beschrieben wird, dass Personen oder Familien schlechter erreicht werden oder weniger davon haben.</p></td><td data-l="Beispiel (konstruiert)"><p>„Manche Familien lesen das gar nicht, die erreicht man so nicht.“</p></td><td data-l="Abgrenzung"><p>Leitet die Person eine Aufgabe für die Schule ab → zusätzlich K5.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K3.5 Technik</strong></p><p class="sd">Fehler, Ausfälle, Bedienprobleme, Benachrichtigungen, die nicht ankommen.</p></td><td data-l="Wird codiert, wenn"><p>… ein technisches Problem oder eine Bedienhürde genannt wird.</p></td><td data-l="Beispiel (konstruiert)"><p>„Die Benachrichtigung kommt bei mir nie.“</p></td><td data-l="Abgrenzung"><p>Probleme nur beim Start → K1.6.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K3.6 Sichtbarkeit</strong></p><p class="sd">Wer was über wen sieht; sich beobachtet fühlen; Einblick zu viel oder zu wenig (Corser et al., 2025; Gouseti &amp; Shaw, 2026).</p></td><td data-l="Wird codiert, wenn"><p>… Einsicht oder Gesehenwerden als Problem beschrieben wird.</p></td><td data-l="Beispiel (konstruiert)"><p>„Die anderen sehen, dass ich nichts abgehakt hab.“</p></td><td data-l="Abgrenzung"><p>Druck durch Vergleich → K3.2.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K3.0 Sonstiges</strong></p><p class="sd">Belastungen außerhalb von K3.1 bis K3.6; vorläufig auch Last-Beschreibungen aus der Codierhilfe Selbstständigkeit.</p></td><td data-l="Wird codiert, wenn"><p>… die Stelle zu K3 gehört, aber keiner Subkategorie zugeordnet werden kann.</p></td><td data-l="Beispiel (konstruiert)"><p>–</p></td><td data-l="Abgrenzung"><p>Bei Häufung neue Subkategorie mit Memo.</p></td></tr>
 </table></div>
 <p class="il">Codierhilfen</p>
 <ul>
@@ -158,7 +198,7 @@
 <li><strong>K3.4 Teilhabe (seit v0.6, aus L-S2):</strong> Zugang, Nutzung und Ertrag nach Ragnedda (2018, nach Addi-Raccah, 2024) stehen als Dimension im Memo, nicht als Subkategorie. Merkmale, die eine Familie erkennbar machen, werden schon beim Transkribieren entfernt.</li>
 <li><strong>K3.6 Sichtbarkeit:</strong> wer was sieht, sich beobachtet fühlen, zu viel oder zu wenig Einblick (Corser et al., 2025; Gouseti &amp; Shaw, 2026). Abgrenzung: K3.2 ist Druck durch Vergleich, K3.6 ist Einsicht. Anlass nur als Check (Gruppen, L-Sicht); im Elternbogen nur spontane Nennungen.</li>
 </ul>
-<p class="im">Ankerbeispiel: nach Erhebung 1</p>
+<p class="im">Ankerbeispiele aus dem Material: nach Erhebung 1. Die Beispiele oben sind konstruiert <em>(k)</em>.</p>
 </section>
 
 <section id="k4">
@@ -166,8 +206,17 @@
 <div class="tw"><table class="it kv">
 <tr><td><p><strong>Definition</strong></p></td><td><p>Vergleiche mit früheren oder parallelen Wegen (Volksschule, SchoolFox, WebUntis, Papier, Messenger), Bewertungen und Empfehlungen, Bedingungen für Weiternutzung oder Abbruch, Änderungswünsche.</p></td></tr>
 <tr><td><p><strong>Abgrenzung</strong></p></td><td><p>Nutzung eines Parallelwegs ohne Vergleich → K1.5. Bedingungen auf Ebene der Schule statt der eigenen Haltung → K5.</p></td></tr>
-<tr><td><p><strong>Subkategorien</strong></p></td><td><p>K4.1 frühere Wege · K4.2 parallele Wege (vor allem 4a) · K4.3 Empfehlung und Bewertung · K4.4 Bedingungen des Dabeibleibens · K4.5 Änderungswünsche</p></td></tr>
 <tr><td><p><strong>Material</strong></p></td><td><p><span class="kid">L‑Früher, L‑3a, L‑3b, L‑S1b</span> · <span class="kid">G‑Früher, G‑3a, G‑S1</span> · <span class="kid">F‑Vergleich, F‑Rat, F‑Ändern</span></p></td></tr>
+</table></div>
+<p class="il">Subkategorien</p>
+<div class="tw"><table class="it sub">
+<tr><th><p>Subkategorie</p></th><th><p>Wird codiert, wenn …</p></th><th><p>Beispiel <em>(k)</em></p></th><th><p>Abgrenzung</p></th></tr>
+<tr><td data-l="Subkategorie"><p><strong>K4.1 Vergleich mit früheren Wegen</strong></p><p class="sd">Vergleich mit dem, was vorher war (Volksschule, Zettel, frühere Klassen).</p></td><td data-l="Wird codiert, wenn"><p>… die App einem früheren Weg gegenübergestellt wird.</p></td><td data-l="Beispiel (konstruiert)"><p>„In der Volksschule war alles auf Zetteln, das ging oft verloren.“</p></td><td data-l="Abgrenzung"><p>Gleichzeitig laufender Weg → K4.2.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K4.2 Vergleich mit parallelen Wegen</strong></p><p class="sd">Vergleich mit Systemen, die gleichzeitig laufen (vor allem in der 4a).</p></td><td data-l="Wird codiert, wenn"><p>… die App einem gleichzeitig genutzten Weg gegenübergestellt wird.</p></td><td data-l="Beispiel (konstruiert)"><p>„SchoolFox ist übersichtlicher, aber da fehlt die Hausübung.“</p></td><td data-l="Abgrenzung"><p>Nur erwähnt, ohne Vergleich → K1.5.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K4.3 Empfehlung und Bewertung</strong></p><p class="sd">Gesamturteil, Empfehlung an andere (Pflichtfrage 3a, F-Rat).</p></td><td data-l="Wird codiert, wenn"><p>… die App als Ganzes bewertet oder (nicht) weiterempfohlen wird.</p></td><td data-l="Beispiel (konstruiert)"><p>„Ich würd das anderen Klassen auf jeden Fall empfehlen.“</p></td><td data-l="Abgrenzung"><p>Bewertung eines einzelnen Problems → K3.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K4.4 Bedingungen des Dabeibleibens</strong></p><p class="sd">Persönliche Bedingungen für Weiternutzung oder Abbruch; genannte Maßstäbe (Nützlichkeit, Bedienbarkeit, Kontakt, Übersicht, Aufwand).</p></td><td data-l="Wird codiert, wenn"><p>… die Person sagt, was für sie gegeben sein muss oder woran sie die App misst.</p></td><td data-l="Beispiel (konstruiert)"><p>„Solange es nicht noch eine App mehr wird, bleib ich dabei.“</p></td><td data-l="Abgrenzung"><p>Bedingungen, die die Schule regeln müsste → K5.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K4.5 Änderungswünsche</strong></p><p class="sd">Wünsche an die App selbst; zusätzlich in die Wunschliste, keine Umsetzung.</p></td><td data-l="Wird codiert, wenn"><p>… die Person etwas an der App ändern, ergänzen oder entfernen möchte.</p></td><td data-l="Beispiel (konstruiert)"><p>„Ein Lesehäkchen wäre schön.“</p></td><td data-l="Abgrenzung"><p>Wünsche an den Einsatz durch die Schule → K5.</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K4.0 Sonstiges</strong></p><p class="sd">Vergleichs- oder Akzeptanzaussagen außerhalb von K4.1 bis K4.5.</p></td><td data-l="Wird codiert, wenn"><p>… die Stelle zu K4 gehört, aber keiner Subkategorie zugeordnet werden kann.</p></td><td data-l="Beispiel (konstruiert)"><p>–</p></td><td data-l="Abgrenzung"><p>Bei Häufung neue Subkategorie mit Memo.</p></td></tr>
 </table></div>
 <p class="il">Codierhilfen</p>
 <ul>
@@ -175,7 +224,7 @@
 <li><strong>K4.5 Änderungswünsche:</strong> gehen zusätzlich in die Wunschliste beim <a href="2026-11-versionsprotokoll.html">Versionsprotokoll</a>. Sie bleiben Material, eine Umsetzung ist nicht zugesagt.</li>
 <li><strong>Zwei Klassen (3b):</strong> Aussagen zu beiden Klassen → K4.1 oder K4.2 und Fallvariable „beide“. Für Ursachen eines Unterschieds gibt es keinen Code.</li>
 </ul>
-<p class="im">Ankerbeispiel: nach Erhebung 1</p>
+<p class="im">Ankerbeispiele aus dem Material: nach Erhebung 1. Die Beispiele oben sind konstruiert <em>(k)</em>.</p>
 </section>
 
 <section id="k5">
@@ -183,8 +232,13 @@
 <div class="tw"><table class="it kv">
 <tr><td><p><strong>Definition</strong></p></td><td><p>Was an der Schule geregelt sein müsste, wer zuständig ist, was Fortbestand, Ausweitung oder ein geordnetes Ende braucht, was die Schule für alle Familien beachten sollte.</p></td></tr>
 <tr><td><p><strong>Abgrenzung</strong></p></td><td><p>Persönliche Bedingungen → K4.4. K5 betrifft die <strong>Organisation</strong>. Die Beschreibung der Familien aus S2 → K3.4; nach K5 nur, was die Person daraus für die Schule ableitet.</p></td></tr>
-<tr><td><p><strong>Subkategorien</strong></p></td><td><p>induktiv, keine Vorgabe</p></td></tr>
 <tr><td><p><strong>Material</strong></p></td><td><p><span class="kid">L‑S1, L‑Intern, L‑Ziel, L‑S1b</span> · <span class="kid">G‑S1</span> · <span class="kid">F‑Ändern</span>, jeweils wo es den Einsatz durch die Schule betrifft</p></td></tr>
+</table></div>
+<p class="il">Subkategorien</p>
+<div class="tw"><table class="it sub">
+<tr><th><p>Subkategorie</p></th><th><p>Wird codiert, wenn …</p></th><th><p>Beispiel <em>(k)</em></p></th><th><p>Abgrenzung</p></th></tr>
+<tr><td data-l="Subkategorie"><p><strong>K5.x <em>induktiv</em></strong></p><p class="sd">Subkategorien entstehen vollständig am Material; keine Vorgabe.</p></td><td data-l="Wird codiert, wenn"><p>–</p></td><td data-l="Beispiel (konstruiert)"><p>„Wenn Sie einmal weg sind, wer kümmert sich dann darum?“</p></td><td data-l="Abgrenzung"><p>Jede neue Subkategorie mit Memo (Datum, Ankerstelle, Abgrenzung, Perspektive).</p></td></tr>
+<tr><td data-l="Subkategorie"><p><strong>K5.0 Sonstiges</strong></p><p class="sd">Stellen zu K5 ohne passende induktive Subkategorie.</p></td><td data-l="Wird codiert, wenn"><p>… die Stelle zu K5 gehört und noch keine Subkategorie besteht.</p></td><td data-l="Beispiel (konstruiert)"><p>–</p></td><td data-l="Abgrenzung"><p>Ausgangspunkt der induktiven Subkategorien.</p></td></tr>
 </table></div>
 <div class="box calm">
 <p class="il">Codierregel Personenbindung · seit v0.6</p>
@@ -194,7 +248,7 @@
 <li><strong>L-Ziel:</strong> wofür die App da sein soll, sensibilisiert durch Ruloff und Petko (2021): ziel- statt werkzeuggetriebene Digitalisierung.</li>
 <li><strong>U4 ist eine Ableitungsfrage.</strong> K5 liefert Material; die Folgerungen zieht die Arbeit, nicht die Befragten.</li>
 </ul>
-<p class="im">Ankerbeispiel: nach Erhebung 1</p>
+<p class="im">Ankerbeispiele aus dem Material: nach Erhebung 1. Die Beispiele oben sind konstruiert <em>(k)</em>.</p>
 </section>
 
 <section id="induktiv">
@@ -214,6 +268,7 @@
 <ul>
 <li><strong>Intracoder-Durchgang</strong> nach drei bis vier Wochen, ohne Sicht auf die erste Codierung. Kuckartz und Rädiker (2024, S. 50) halten eine zweite codierende Person für verzichtbar, wenn die Hauptkategorien nahezu eins zu eins aus dem Leitfaden stammen.</li>
 <li><strong>Konsensdurchgang mit der Betreuung</strong> an ausgewählten Stellen der Feincodierung, also bei den Subkategorien. Dort empfehlen dieselben Autoren Teamarbeit (S. 70 f.).</li>
+<li><strong>Bilden und Anwenden getrennt</strong> <em>(seit v0.7a)</em>: Für das <em>Bilden</em> von Kategorien am Material verlangen Kuckartz und Rädiker (2022, S. 82 f.) keine Übereinstimmung zwischen Codierenden; es ist ein aktiver Konstruktionsprozess. Für das <em>Anwenden</em> halten sie Übereinstimmung für gerechtfertigt. Deshalb werden die Subkategorien allein gebildet und ihre Anwendung über die beiden Durchgänge oben abgesichert.</li>
 <li>Jede Änderung am Handbuch mit Datum und Grund im Protokoll unten.</li>
 </ul>
 <p class="im">Die Methodenliteratur steht im <a href="2026-07-literaturverzeichnis.html#methodik-analyse">Literaturverzeichnis, Kategorie 10</a>.</p>
@@ -223,6 +278,9 @@
 <h2 class="ih">Änderungen</h2>
 <div class="tw"><table class="it">
 <tr><th><p>Datum</p></th><th><p>Fassung und Änderung</p></th><th><p>Anlass</p></th></tr>
+<tr><td><p>02.12.2026</p></td><td><p><strong>v0.8:</strong> jede Subkategorie mit Beschreibung, Anwendung, konstruiertem Beispiel und Abgrenzung; Restkategorien K1.0 bis K5.0 in den Tabellen</p></td><td><p>Prüfung gegen Kuckartz und Rädiker (2022, S. 66): Subkategorien hatten nur Namen</p></td></tr>
+<tr><td><p>02.12.2026</p></td><td><p><strong>v0.7b:</strong> Interviewerfragen werden mitcodiert, wenn die Antwort sonst unverständlich ist</p></td><td><p>Codierregel 3 nach Kuckartz und Rädiker (2022, S. 136)</p></td></tr>
+<tr><td><p>02.12.2026</p></td><td><p><strong>v0.7a:</strong> Absicherung um die Trennung von Bilden und Anwenden ergänzt</p></td><td><p>Kuckartz und Rädiker (2022, S. 82 f.)</p></td></tr>
 <tr><td><p>23.11.2026</p></td><td><p><strong>v0.7:</strong> Regel „Inhalt, nicht Dynamik“ für die Gruppeninterviews; G-Beteiligung nur noch spontan</p></td><td><p>Begriffsklärung Gruppeninterview (E13); keine Eintragsrechte in 1b und 4a</p></td></tr>
 <tr><td><p>19.11.2026</p></td><td><p><strong>v0.6:</strong> Codierhilfen zu Selbstständigkeit (K2.2, K2.3, Valenz K3), zu L-2b, zu K3.3 aus L-2c und zu K3.4 aus L-S2; K5 an das Szenario S1 angepasst, Codierregel Personenbindung; Material je Kategorie; Probeinterview wird nicht codiert</p></td><td><p><a href="2026-11-e1-probeinterview-lehrpersonen.html">Probeinterview</a>, Leitfaden Lehrpersonen v0.7</p></td></tr>
 <tr><td><p>09.11.2026</p></td><td><p><strong>v0.5 und v0.5a:</strong> K3.6 mit Anlass auch bei Lehrpersonen (L-Sicht), K1.7 über L-Kinderweg, K5-Material aus L-S1, L-Intern, L-Ziel und L-S1b</p></td><td><p>Prüfung Leitfaden Lehrpersonen v0.6</p></td></tr>
