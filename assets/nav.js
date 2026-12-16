@@ -43,7 +43,8 @@
       { name: 'Rahmen & Betreuung', items: [
         ['2026-07-rahmenbedingungen.html', 'Rahmenbedingungen & Fahrplan'],
         ['gespraechsvorbereitung.html', 'Vorbereitung erstes Fachgespräch'],
-        ['2026-12-betreuungsgespraech.html', 'Betreuungsgespräch Erhebung 1'] ] } ] },
+        ['2026-12-betreuungsgespraech.html', 'Betreuungsgespräch Erhebung 1'],
+        ['2026-12-researchlab-kurzvorstellung.html', 'ResearchLAB: Projekt in fünf Minuten'] ] } ] },
     { ebene: 2, name: 'Der Gegenstand', anchor: 'ebene-2', groups: [
       { name: null, items: [
         ['2026-07-app-systemueberblick.html', 'App-Systemüberblick'] ] } ] },

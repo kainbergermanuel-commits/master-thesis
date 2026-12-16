@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script>/* Darstellung vor dem ersten Zeichnen setzen, sonst blitzt die falsche Fassung auf. Standard: hell. */try{var t=localStorage.getItem("mt-theme");if(t==="dark"||t==="auto")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ResearchLAB: Projekt in fünf Minuten · Master-Thesis ClassHaven</title>
+<meta name="description" content="Kurzvorstellung des Forschungsprojekts für die Gruppensitzung im ResearchLAB (PH NÖ): Klärung, Fragestellung, Methode, Ergebnis und Grenzen, Ausblick auf die Präsentation am 23.01.2027.">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesque:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/instrument.css">
+<script src="../assets/nav.js" defer></script>
+<style>
+.doc details{border:1px solid rgba(127,127,127,.3);border-radius:10px;padding:8px 14px;margin:8px 0}
+.doc details summary{cursor:pointer;font-weight:700}
+.doc details[open] summary{margin-bottom:6px}
+.doc blockquote{margin:6px 0;padding:6px 12px;border-left:3px solid #0E7F78}
+.doc .say{background:rgba(14,127,120,.08);border-radius:10px;padding:10px 14px;margin:8px 0}
+.doc .one{border-radius:16px;padding:16px 20px;margin:4px 0 14px;background:linear-gradient(135deg,rgba(14,127,120,.13),rgba(184,114,30,.07))}
+.doc .one .ol{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0E7F78;margin:0 0 4px}
+.doc .one .ot{font-size:19px;line-height:1.5;margin:0}
+.doc .steps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.doc .steps a{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;border:1px solid rgba(127,127,127,.3);text-decoration:none;font-weight:700;font-size:14px;color:inherit}
+.doc .steps span{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#0E7F78;color:#fff;font-size:12px}
+.doc .cards4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}
+@media (max-width:860px){.doc .cards4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.doc .cards4{grid-template-columns:minmax(0,1fr)}}
+.doc .cards4 div{border:1px solid rgba(127,127,127,.28);border-radius:12px;padding:10px 12px;font-size:14.5px;line-height:1.45}
+.doc .cards4 b{display:block;color:#0E7F78;font-size:16px;margin-bottom:3px}
+.doc .mcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0}
+@media (max-width:860px){.doc .mcards{grid-template-columns:minmax(0,1fr)}}
+.doc .mc{border:1px solid rgba(127,127,127,.28);border-radius:14px;padding:12px 14px;min-width:0}
+.doc .mc p{margin:4px 0;font-size:14.5px;line-height:1.45}
+.doc .mc .mh{font-weight:800;font-size:17px;color:#0E7F78;margin:0}
+.doc .mc .mw{opacity:.85}
+.doc .mc .plus b{color:#2E9C6E}.doc .mc .minus b{color:#B8721E}
+.doc .tl2{display:grid;gap:6px;margin:10px 0}
+.doc .tl2 div{display:flex;gap:10px;align-items:baseline;font-size:15px}
+.doc .tl2 span{flex:none;width:70px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:2px 0;text-align:center;border-radius:999px;border:1px dashed rgba(127,127,127,.5)}
+.doc .tl2 .d span{background:rgba(46,156,110,.15);color:#2E9C6E;border:none}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <a href="../index.html#g-rahmen" class="backlink">
+      <svg class="i" viewBox="0 0 24 24" style="width:15px;height:15px"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Übersicht
+    </a>
+    <div class="brand">
+      <span class="glyph"><svg class="i" viewBox="0 0 24 24"><path d="M12 3a4 4 0 0 1 4 4v4a4 4 0 0 1-8 0V7a4 4 0 0 1 4-4zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+      ResearchLAB
+    </div>
+    <div class="legend"><span class="chip mid">16.12.2026</span></div>
+  </div>
+</div>
+
+<div class="wrap wrap-wide">
+  <header class="hero">
+    <div class="eyebrow">ResearchLAB · Praxisbezogene Forschung · Gruppensitzung</div>
+    <h1>Mein Forschungsprojekt in fünf Minuten</h1>
+    <p class="lede">Was ich erforsche, wie ich vorgehe, wo ich stehe und was ich am 23. Jänner 2027 vorstelle · gegliedert nach den vier Schritten aus der Lehrveranstaltung</p>
+  </header>
+
+  <article class="doc">
+
+<div class="one"><p class="ol">Das Projekt in einem Satz</p><p class="ot">An meiner Schule wird eine selbst entwickelte Schul-App erprobt. Ich untersuche, <strong>wie Lehrpersonen, Kinder und Eltern sie in ihren Alltag einbauen und welche Bedeutung sie ihr geben</strong>, und nicht, ob die App „wirkt“.</p></div>
+
+<div class="steps" aria-label="Aufbau">
+  <a href="#klaerung"><span>1</span>Klärung</a>
+  <a href="#frage"><span>2</span>Fragestellung</a>
+  <a href="#methode"><span>3</span>Methode</a>
+  <a href="#ergebnis"><span>4</span>Ergebnis &amp; Grenzen</a>
+  <a href="#jaenner"><span>→</span>Im Jänner</a>
+</div>
+
+<h3 class="ih" id="klaerung"><strong>1 · Klärung: Worum geht es?</strong></h3>
+<div class="tw"><table class="it">
+<tr><td><p><strong>Die Situation</strong></p></td><td><p>Die Schulleitung hat nach einer Lösung für Hausübungen und Organisation gefragt. Daraus ist <strong>ClassHaven</strong> entstanden, eine App, die eine Lehrperson der Schule gebaut hat: Hausübungen, Termine, digitales Mitteilungsheft, Anwesenheit, Stundenplan, mit je eigener Ansicht für Lehrpersonen, Kinder und Eltern. Daneben laufen an der Schule weiter SchoolFox und WhatsApp.</p></td></tr>
+<tr><td><p><strong>Warum das interessant ist</strong></p></td><td><p>Die Forschung untersucht fast nur <strong>zugekaufte</strong> Systeme. Eine App, die in derselben Schule entwickelt und genutzt wird, kommt praktisch nicht vor, ebenso wenig der Blick auf alle drei Gruppen zugleich.</p></td></tr>
+<tr><td><p><strong>Was ich erwarte</strong></p></td><td><p>Ich erwarte keine Erfolgsgeschichte, sondern ein gemischtes Bild: Entlastung und Mehrarbeit, Nutzung und Umgehung. Der Forschungsstand ist zurückhaltend: Ein Review von 29 Studien findet keine klare Evidenz, dass Technik allein die Elternbeteiligung verbessert (See et al., 2021).</p></td></tr>
+<tr><td><p><strong>Meine Rolle</strong></p></td><td><p>Ich habe die App gebaut, bin Klassenvorstand einer der Klassen und führe die Interviews. Diese <strong>Doppelrolle</strong> lege ich offen und behandle sie als eigene Limitation (Abschnitt 4).</p></td></tr>
+</table></div>
+
+<h3 class="ih" id="frage"><strong>2 · Fragestellung: Was will ich wissen?</strong></h3>
+<div class="say"><p><strong>Forschungsfrage:</strong> Wie eignen sich Lehrpersonen, Schüler*innen und Eltern eine schulintern entwickelte Kommunikations- und Organisations-App im Rahmen einer Erprobung in der Sekundarstufe I an, welche Bedeutung schreiben sie ihr für schulische Informations- und Beteiligungsprozesse zu, und welche Folgerungen ergeben sich daraus für schulische Leitungs- und Entwicklungsarbeit?</p></div>
+<div class="cards4">
+  <div><b>U1</b>Wie wird die App genutzt, und wo anders als gedacht?</div>
+  <div><b>U2</b>Welche Veränderungen schreiben die Beteiligten ihr zu, und welche Belastungen?</div>
+  <div><b>U3</b>Wie vergleichen sie sie mit SchoolFox und Co.?</div>
+  <div><b>U4</b>Was folgt daraus für die Schulleitung? <em>(wird abgeleitet, nicht erfragt)</em></div>
+</div>
+<p><strong>Wichtig:</strong> Ich frage bewusst <strong>nicht, ob die App wirkt</strong>. Ohne Vergleichsgruppe und ohne Vorher-Nachher-Messung lässt sich das nicht zeigen. Ich untersuche, was die Beteiligten der App <em>zuschreiben</em>. <strong>Wo finde ich die Antwort?</strong> Bei den Beteiligten selbst, in zwei Klassen: einer fünften und einer achten Schulstufe.</p>
+
+<h3 class="ih" id="methode"><strong>3 · Methode: Wie gehe ich vor?</strong></h3>
+<p>Qualitativ, also mit offenen Gesprächen und Fragen statt Zahlen. Drei Gruppen, drei passende Instrumente:</p>
+<div class="mcards">
+  <div class="mc"><p class="mh">Lehrpersonen</p><p class="mw">Leitfadeninterview, einzeln, rund 30 Minuten</p><p class="plus"><b>+</b> Zwiespältiges wird sichtbar, also Entlastung <em>und</em> Mehrarbeit.</p><p class="minus"><b>−</b> Ich bin Kollege; Antworten können gefällig ausfallen.</p></div>
+  <div class="mc"><p class="mh">Kinder</p><p class="mw">Gruppeninterview je Klasse, 6 bzw. 8 Kinder, mit Kartenaufgabe</p><p class="plus"><b>+</b> In der Gruppe trauen sich Kinder mehr; sie ergänzen und widersprechen einander.</p><p class="minus"><b>−</b> Nicht jede Stimme ist einem Kind zuzuordnen, deshalb zählt die Gruppe als Ganzes.</p></div>
+  <div class="mc"><p class="mh">Eltern</p><p class="mw">offener Fragebogen, auf Papier, freiwillig auch online</p><p class="plus"><b>+</b> Keine Termine nötig; erreicht auch Familien mit wenig digitaler Übung.</p><p class="minus"><b>−</b> Kurze Antworten, kein Nachfragen möglich.</p></div>
+</div>
+<p><strong>Auswertung:</strong> qualitative Inhaltsanalyse nach Kuckartz und Rädiker (2022). Die Aussagen werden Themen zugeordnet; fünf Hauptthemen stehen vorab fest (aus den Unterfragen), die Unterthemen entstehen beim Lesen des Materials. Zwei Zeitpunkte: jetzt im Herbst und gegen Schuljahresende, damit sichtbar wird, was nach der ersten Neugier bleibt.</p>
+<p><strong>Datenschutz und Freiwilligkeit:</strong> Einwilligungen über eine neutrale Stelle an der Schule, Pseudonyme schon beim Abtippen, Aufnahmen werden lokal ohne Cloud verschriftlicht.</p>
+
+<h3 class="ih" id="ergebnis"><strong>4 · Ergebnis und Grenzen: Wo stehe ich?</strong></h3>
+<div class="tl2">
+  <div class="d"><span>erledigt</span>Probeinterview mit einer Lehrperson (19.11.)</div>
+  <div class="d"><span>erledigt</span>Gruppeninterview fünfte Schulstufe (02.12.)</div>
+  <div class="d"><span>erledigt</span>erstes Lehrpersonen-Interview (14.12.)</div>
+  <div class="d"><span>läuft</span>Transkripte prüfen, erste Auswertungsphase</div>
+  <div><span>offen</span>Gruppeninterview achte Schulstufe, weitere Lehrpersonen, Elternbögen</div>
+</div>
+<p><strong>Erster Eindruck, ganz vorläufig:</strong></p>
+<p><span class="pk">·  </span>Die App wird <strong>selektiv</strong> genutzt: Jede Person sucht sich wenige Teile heraus.</p>
+<p><span class="pk">·  </span>Jeder Kanal hat für die Beteiligten <strong>seine eigene Aufgabe</strong>: einer gilt als offiziell, einer als schnell, die App als organisatorisch.</p>
+<p><span class="pk">·  </span>Was ich als Entwickler für zentral hielt, den spielerischen Teil, <strong>kommt kaum vor</strong>. Das finde ich methodisch besonders lehrreich.</p>
+<p><strong>Was meine Forschung nicht leisten kann:</strong></p>
+<p><span class="pk">·  </span><strong>Keine Wirkungsaussagen</strong>, nur Zuschreibungen.</p>
+<p><span class="pk">·  </span><strong>Wenige Fälle</strong> an einer Schule: keine Verallgemeinerung, keine Prozente.</p>
+<p><span class="pk">·  </span><strong>Doppelrolle</strong> als Entwickler, Kollege und Interviewer. Gegenmittel: Vorannahmen schriftlich festgehalten, eigene Fragefehler im Transkript markiert, Auswertung nach festen Regeln in einem <a href="2026-11-e1-kategorienhandbuch.html">Kategorienhandbuch</a>.</p>
+
+<h3 class="ih" id="jaenner"><strong>Was ich am 23. Jänner vorstelle</strong></h3>
+<div class="cards4">
+  <div><b>Design</b>Frage, drei Gruppen, drei Instrumente, zwei Zeitpunkte</div>
+  <div><b>Vorgehen</b>wie aus Gesprächen geordnete Befunde werden</div>
+  <div><b>Erste Befunde</b>aus der ersten Erhebungswelle</div>
+  <div><b>Grenzen</b>und wie ich mit der Doppelrolle umgehe</div>
+</div>
+
+<h3 class="ih" id="fragen"><strong>Meine Frage an Sie</strong></h3>
+<div class="say"><p>Die Befunde stammen aus einer kleinen Schule, Personen wären über wörtliche Aussagen schnell erkennbar. <strong>Reicht es im Jänner, wenn ich Befunde zusammengefasst zeige, ohne wörtliche Zitate?</strong></p></div>
+<details><summary>Ausweichfragen</summary>
+<p><span class="pk">·  </span>Soll der Schwerpunkt im Jänner eher auf Methode und Reflexion liegen oder auf ersten Ergebnissen? Die zweite Klasse ist bis dahin vielleicht noch nicht ausgewertet.</p>
+<p><span class="pk">·  </span>Wie gewichten Sie die Doppelrolle als Entwickler und Forscher in praxisbezogener Forschung: eher als Grenze oder eher als Stärke?</p></details>
+
+<details><summary>Für mich: Kurzantworten, falls die Gruppe nachfragt</summary>
+<div class="tw"><table class="it">
+<tr><td><p><strong>Bist du nicht befangen?</strong></p></td><td><p>Ja, deshalb habe ich meine Erwartungen vorher aufgeschrieben. Eine davon hat sich schon als falsch erwiesen, und das berichte ich.</p></td></tr>
+<tr><td><p><strong>Warum keine große Umfrage?</strong></p></td><td><p>Mich interessiert das Wie und Warum, nicht das Wie viele.</p></td></tr>
+<tr><td><p><strong>Wie viele Leute?</strong></p></td><td><p>Vier Lehrpersonen, zwei Gruppen mit 6 und 8 Kindern, die Eltern beider Klassen. Ausgewählt nach Aussagekraft, nicht nach Menge (Malterud et al., 2016).</p></td></tr>
+<tr><td><p><strong>Wie geht es weiter?</strong></p></td><td><p>Zweite Erhebung gegen Schuljahresende mit denselben Gruppen.</p></td></tr>
+</table></div></details>
+
+<p class="im" style="margin-top:18px">Vertiefung für Interessierte: <a href="2026-11-erhebung-1.html">Erhebung 1</a> · <a href="2026-07-forschungsdesign.html">Forschungsdesign</a> · <a href="2026-11-e1-kategorienhandbuch.html">Kategorienhandbuch</a> · <a href="2026-12-e1-memos.html">Memos und Fallzusammenfassungen</a>. Fachbegriffe sind beim Überfahren mit der Maus erklärt.</p>
+  </article>
+  <div class="foot">
+    <span>ResearchLAB · Gruppensitzung 16.12.2026 · Präsentation am 23.01.2027</span>
+    <span>Master-Thesis ClassHaven · PH Niederösterreich</span>
+  </div>
+</div>
+
+</body>
+</html>
