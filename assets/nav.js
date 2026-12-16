@@ -42,7 +42,8 @@
         ['2026-08-feldeinfuehrung.html', 'Feldeinführung & Erhebungsstart'] ] },
       { name: 'Rahmen & Betreuung', items: [
         ['2026-07-rahmenbedingungen.html', 'Rahmenbedingungen & Fahrplan'],
-        ['gespraechsvorbereitung.html', 'Vorbereitung erstes Fachgespräch'] ] } ] },
+        ['gespraechsvorbereitung.html', 'Vorbereitung erstes Fachgespräch'],
+        ['2026-12-betreuungsgespraech.html', 'Betreuungsgespräch Erhebung 1'] ] } ] },
     { ebene: 2, name: 'Der Gegenstand', anchor: 'ebene-2', groups: [
       { name: null, items: [
         ['2026-07-app-systemueberblick.html', 'App-Systemüberblick'] ] } ] },
@@ -77,7 +78,8 @@
         ['2026-11-e1-fragebogen-eltern.html', 'Fragebogen Eltern · 5. Schulstufe'],
         ['2026-11-e1-fragebogen-eltern-4a.html', 'Fragebogen Eltern · 8. Schulstufe'],
         ['2026-11-e1-formulierungsentscheidungen.html', 'Formulierungsentscheidungen'],
-        ['2026-11-e1-kategorienhandbuch.html', 'Kategorienhandbuch'] ] } ] }
+        ['2026-11-e1-kategorienhandbuch.html', 'Kategorienhandbuch'],
+        ['2026-12-e1-memos.html', 'Memos und Fallzusammenfassungen'] ] } ] }
   ];
 
   // ---- Pfade ---------------------------------------------------------------
