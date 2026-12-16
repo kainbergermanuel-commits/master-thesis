@@ -466,7 +466,26 @@
     ['saettigung', /\bSättigung\b/],
     ['inhaltsanalyse', /\b[Qq]ualitative[nr]? Inhaltsanalyse\b/],
     ['neuheitseffekt', /\b[Nn]euheitseffekt\b|\b[Nn]ovelty-Effekt\b/],
-    ['ses', /\bsozioökonomische[nmrs]? Status\b/i]
+    ['ses', /\bsozioökonomische[nmrs]? Status\b/i],
+    ['auswertung-fall', /\bFall\b|\bFälle\b/],
+    ['hauptkategorie', /\b(?:Haupt|Sub)kategorien?\b/],
+    ['deduktiv-induktiv', /\b(?:deduktiv|induktiv)(?:-induktiv)?(?:e[nmrs]?)?\b/],
+    ['codieren', /\b[Cc]odier(?:en|t|ung)\b/],
+    ['kategoriendefinition', /\bKategoriendefinition(?:en)?\b|\bDefinition, Beispiel und Abgrenzung\b/],
+    ['ankerbeispiel', /\bAnkerbeispiele?n?\b/],
+    ['restkategorie', /\bRestkategorien?\b/],
+    ['memo', /\bMemos?\b/],
+    ['fallzusammenfassung', /\bFallzusammenfassung(?:en)?\b/],
+    ['initiierende-textarbeit', /\binitiierende[n]? Textarbeit\b/i],
+    ['vergewisserung', /\bVergewisserung(?:s-Memo)?\b/],
+    ['themenmatrix', /\bThemenmatrix\b|\bTabelle (?:aus )?Fällen und Kategorien\b/],
+    ['intracoder', /\bIntracoder(?:-Prüfung|-Durchgang)?\b/],
+    ['konsensuelles-codieren', /\b[Kk]onsensuelle[nr]? (?:Durchgang|Codieren)\b/],
+    ['intercoder', /\bIntercoder(?:-Übereinstimmung|-Reliabilität)?\b/],
+    ['transkription', /\bTranskription\b|\bTranskripte?\b/],
+    ['gruppeninterview', /\bGruppeninterviews?\b/],
+    ['leitfadeninterview', /\bSPSS-Prinzip\b|\bLeitfadeninterviews?\b/],
+    ['praesupposition', /\bPräsupposition(?:en)?\b|\bAnnahme in die Frage\b/]
   ];
   var GLOSS_FILE = '2026-07-begriffsdefinitionen.html';
   var ICON_BOOK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>';
