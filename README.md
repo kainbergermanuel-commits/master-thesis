@@ -21,7 +21,7 @@ liegen separat im lokalen Arbeitsordner und werden nicht 1:1 hierher
 | **Phase** | Feldphase: Erhebung 1 läuft (Probeinterview 19.11., Gruppeninterview der fünften Schulstufe 02.12., erstes Lehrpersonen-Interview 14.12.), Transkription und erste Auswertungsphase begonnen |
 | **Seiten** | 42 (Startseite und 41 Seiten unter `docs/`) |
 | **Mappe** | 58 Entwurfsdokumente als Markdown unter `mappe/` |
-| **Literaturbestand** | 96 aktive Quellen (Stand 24.12.2026), einzeln bewertet, in zehn Kategorien; ERIC und FIS Bildung durchsucht, offen: zwei Volltexte und zwei Beschaffungen |
+| **Literaturbestand** | 96 aktive Quellen (Stand 24.12.2026), einzeln bewertet, in zehn Kategorien; ERIC und FIS Bildung durchsucht, offen: zwei Beschaffungen |
 | **Forschungsfrage** | dreimal präzisiert, am 17.08.2026 mit der Betreuung abgestimmt |
 | **Exposé** | am 17.08.2026 besprochen, inhaltlich ohne Einwände; liegt privat als `.docx` |
 | **Empirie** | App seit Schulbeginn im Einsatz; Erhebung 1 dokumentiert unter `docs/2026-11-erhebung-1.html`, Änderungen an der App unter `docs/2026-11-versionsprotokoll.html` |
