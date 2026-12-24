@@ -14,14 +14,14 @@ Bewusst kuratiert: Rohnotizen, Quellenbewertungen und private Vorbereitungen
 liegen separat im lokalen Arbeitsordner und werden nicht 1:1 hierher
 übernommen – hier stehen nur präsentable, abgeschlossene Inhalte.
 
-## Stand (09.11.2026)
+## Stand (24.12.2026)
 
 | | |
 |---|---|
 | **Phase** | Feldphase: Erhebung 1 in beiden Settings, Einwilligungsrunde läuft, Interviews ab 17.11., Gruppeninterviews am 02. und 09.12.2026 |
-| **Seiten** | 36 (Startseite, 29 Dokumente, 6 Instrumentenseiten unter `docs/`) |
+| **Seiten** | 42 (Startseite und 41 Seiten unter `docs/`) |
 | **Mappe** | 58 Entwurfsdokumente als Markdown unter `mappe/` |
-| **Literaturbestand** | 52 aktive Quellen, einzeln bewertet, in zehn Kategorien; Lückenanalyse für den Theorieteil abgeschlossen |
+| **Literaturbestand** | 87 aktive Quellen (Stand 24.12.2026), einzeln bewertet, in zehn Kategorien; offen: Suchlauf in FIS Bildung und ERIC |
 | **Forschungsfrage** | dreimal präzisiert, am 17.08.2026 mit der Betreuung abgestimmt |
 | **Exposé** | am 17.08.2026 besprochen, inhaltlich ohne Einwände; liegt privat als `.docx` |
 | **Empirie** | App seit Schulbeginn im Einsatz; Erhebung 1 dokumentiert unter `docs/2026-11-erhebung-1.html`, Änderungen an der App unter `docs/2026-11-versionsprotokoll.html` |
