@@ -18,7 +18,7 @@ liegen separat im lokalen Arbeitsordner und werden nicht 1:1 hierher
 
 | | |
 |---|---|
-| **Phase** | Feldphase: Erhebung 1 in beiden Settings, Einwilligungsrunde läuft, Interviews ab 17.11., Gruppeninterviews am 02. und 09.12.2026 |
+| **Phase** | Feldphase: Erhebung 1 läuft (Probeinterview 19.11., Gruppeninterview der fünften Schulstufe 02.12., erstes Lehrpersonen-Interview 14.12.), Transkription und erste Auswertungsphase begonnen |
 | **Seiten** | 42 (Startseite und 41 Seiten unter `docs/`) |
 | **Mappe** | 58 Entwurfsdokumente als Markdown unter `mappe/` |
 | **Literaturbestand** | 87 aktive Quellen (Stand 24.12.2026), einzeln bewertet, in zehn Kategorien; offen: Suchlauf in FIS Bildung und ERIC |
@@ -77,13 +77,15 @@ Arbeitsordner sind divergent und werden nicht gepflegt.
 
 ### Zahlen, die zusammenpassen müssen
 
-Ändert sich der Literaturbestand, sind **vier** Orte nachzuziehen, sonst
+Ändert sich der Literaturbestand, sind mindestens **sechs** Orte nachzuziehen, sonst
 widersprechen sie einander:
 
 1. `docs/2026-07-literaturverzeichnis.html` – Quellenkarten und Kopfzahl
 2. `docs/2026-07-literaturkarte.html` – Tabellenzeilen, Filterleiste, Kopfzahl
 3. `index.html` – Stand-Block und die beiden Dokumentkarten
-4. `papers and references/README.md` im Arbeitsordner – Ordnertabelle
+4. `docs/2026-11-theorielandkarte.html` – Quellen je Kapitel und Kopfzahl
+5. `docs/2026-08-suchstrategie.html` – Protokollzeile, Grenzen, Kopfzahl
+6. `papers and references/README.md` im Arbeitsordner – Ordnertabelle
 
 Der Stand-Block auf der Startseite veraltet erfahrungsgemäß zuerst.
 
