@@ -19,7 +19,7 @@
 **0–2 · Ansage**
 
 > „Wir haben in dieser Klasse eine App für Hausübungen, Termine und Nachrichten. Sie heißt
-> KlassenHub. Heute machen wir genau eine Sache damit, mehr nicht."
+> ClassHaven. Heute machen wir genau eine Sache damit, mehr nicht."
 
 **2–4 · Der Abgrenzungssatz**
 

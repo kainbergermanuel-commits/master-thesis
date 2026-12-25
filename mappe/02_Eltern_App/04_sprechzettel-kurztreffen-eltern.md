@@ -26,7 +26,7 @@ Termine · Erinnerungen · Stundenplan · Dienste · Krankmeldung.
 Einmal am eigenen Handy vorzeigen. Das spart zehn Rückfragen.
 
 **4 · Ein Weg statt mehrerer** (30 Sek)
-> „In dieser Klasse läuft die Klassenorganisation über KlassenHub. Sie müssen nicht an zwei
+> „In dieser Klasse läuft die Klassenorganisation über ClassHaven. Sie müssen nicht an zwei
 > Stellen nachsehen. Was die Schule schulweit schickt, kommt weiter auf dem bisherigen Weg."
 
 ⚠️ Hier **keine** Vergleichsliste. Kein „besser als", kein „übersichtlicher als". Nur der Grund

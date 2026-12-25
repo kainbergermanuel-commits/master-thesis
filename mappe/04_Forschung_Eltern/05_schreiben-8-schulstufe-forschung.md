@@ -10,7 +10,7 @@
 
 **Liebe Eltern und Erziehungsberechtigte der [[KLASSE_8]],**
 
-seit Anfang September verwenden wir in Englisch, Mathematik und Deutsch die App KlassenHub für
+seit Anfang September verwenden wir in Englisch, Mathematik und Deutsch die App ClassHaven für
 Hausübungen und Termine. **Getrennt davon** schreibe ich eine Masterarbeit über die Einführung
 dieser App und frage Sie hiermit, ob Sie daran teilnehmen möchten.
 

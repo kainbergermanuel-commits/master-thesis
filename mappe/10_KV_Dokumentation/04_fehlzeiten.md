@@ -1,7 +1,7 @@
 # Fehlzeiten
 
 > **Status:** Entwurf 20.08.2026 · **Amtsschrift** · **Kein Forschungsbezug**
-> **Hinweis:** In der [[KLASSE_5]] läuft die Meldung über KlassenHub. Dieses Blatt ist die
+> **Hinweis:** In der [[KLASSE_5]] läuft die Meldung über ClassHaven. Dieses Blatt ist die
 > Papierübersicht und der Rückfallweg. Die schulrechtliche Führung erfolgt in der Schulverwaltung,
 > nicht in der App.
 

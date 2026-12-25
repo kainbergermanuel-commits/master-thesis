@@ -12,7 +12,7 @@
 **Liebe Eltern und Erziehungsberechtigte der [[KLASSE_8]],**
 
 in diesem Schuljahr verwende ich in **Englisch** gemeinsam mit den Kolleg*innen in **Mathematik**
-und **Deutsch** eine App namens **KlassenHub** für Hausübungen und Terminen. Sie ist an dieser
+und **Deutsch** eine App namens **ClassHaven** für Hausübungen und Terminen. Sie ist an dieser
 Schule entstanden, Anlass war die Frage der Direktion nach einer Lösung für Hausübungen und
 Organisation.
 

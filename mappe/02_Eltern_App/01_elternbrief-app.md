@@ -1,4 +1,4 @@
-# Elternbrief: KlassenHub in der [[KLASSE_5]]
+# Elternbrief: ClassHaven in der [[KLASSE_5]]
 
 > **Status:** Entwurf 20.08.2026 · **Strang A** · **Druck:** 1 Seite · **Verteilung:** erste Schulwoche, mit dem Zugangskuvert
 > **Offen:** [[APP_ADRESSE]] · Datum des Kurztreffens
@@ -9,7 +9,7 @@
 
 **Liebe Eltern und Erziehungsberechtigte,**
 
-ab diesem Schuljahr läuft die Organisation unserer Klasse über eine App namens **KlassenHub**.
+ab diesem Schuljahr läuft die Organisation unserer Klasse über eine App namens **ClassHaven**.
 Dieser Brief erklärt in Kürze, worum es geht und was Sie heute tun müssen.
 
 **Warum es sie gibt.** Die Direktion hat nach einer Lösung für Hausübungen und Organisation
@@ -28,7 +28,7 @@ gefragt. Ich habe sie entwickelt, sie läuft an dieser Schule.
 Bitte melden Sie sich heute Abend einmal an und legen Sie die Seite auf den Startbildschirm
 Ihres Handys. Wie das geht, steht auf dem beiliegenden Merkblatt. Das dauert etwa fünf Minuten.
 
-**Ein Weg statt mehrerer.** In dieser Klasse läuft die Klassenorganisation über KlassenHub. Sie
+**Ein Weg statt mehrerer.** In dieser Klasse läuft die Klassenorganisation über ClassHaven. Sie
 müssen nicht an zwei Stellen nachsehen. Was die Schule schulweit versendet, kommt weiterhin auf
 dem bisherigen Weg.
 

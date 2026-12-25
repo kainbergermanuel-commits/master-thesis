@@ -1,4 +1,4 @@
-# Sprechzettel Konferenzpunkt KlassenHub
+# Sprechzettel Konferenzpunkt ClassHaven
 
 > **Status:** Entwurf 20.08.2026 · **Strang A** · **Dauer:** 10 Minuten · **Wann:** Konferenz vor Schulbeginn
 > **Regel:** Das Kollegenblatt wird nicht vorgelesen, nur verortet.
@@ -6,7 +6,7 @@
 ---
 
 **1 · Was und für wen** (1 Min)
-KlassenHub, ab Schulstart in der [[KLASSE_5]] als gesamte Klassenorganisation, in der
+ClassHaven, ab Schulstart in der [[KLASSE_5]] als gesamte Klassenorganisation, in der
 [[KLASSE_8]] in Englisch, Mathematik und Deutsch.
 
 **2 · Der Anlass** (30 Sek)

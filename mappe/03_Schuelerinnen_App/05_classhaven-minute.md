@@ -1,4 +1,4 @@
-# Die KlassenHub-Minute
+# Die ClassHaven-Minute
 
 > **Status:** Entwurf 20.08.2026 · **Strang A, mit Doppelnutzen** · **Dauer:** 3 Minuten wöchentlich
 > **Wann:** fixer Punkt in der KV-Stunde, ab Woche 2
@@ -21,7 +21,7 @@ nicht personenbezogen notiert.
 
 ## Ablauf
 
-> „KlassenHub-Minute. Was hat diese Woche nicht funktioniert?"
+> „ClassHaven-Minute. Was hat diese Woche nicht funktioniert?"
 
 Aufzeigen, sammeln, nichts kommentieren, nichts verteidigen. Am Ende:
 

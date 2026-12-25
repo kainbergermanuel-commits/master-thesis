@@ -14,7 +14,7 @@ große Arbeit schreiben. Das ist ungefähr so, als müsstest du ein sehr, sehr l
 
 ## Worüber ich schreibe
 
-Ich schreibe darüber, **wie ihr die App KlassenHub benutzt.**
+Ich schreibe darüber, **wie ihr die App ClassHaven benutzt.**
 
 Ich will wissen:
 

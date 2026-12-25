@@ -12,7 +12,7 @@
 ## Worum es geht
 
 Ich schreibe eine Masterarbeit an der Pädagogischen Hochschule Niederösterreich, betreut von
-[[BETREUUNG]]. Darin untersuche ich, **wie Lehrpersonen, Kinder und Eltern die App KlassenHub im
+[[BETREUUNG]]. Darin untersuche ich, **wie Lehrpersonen, Kinder und Eltern die App ClassHaven im
 Alltag verwenden und welche Bedeutung sie ihr geben.**
 
 Die Bildungsdirektion für Niederösterreich hat die Untersuchung genehmigt, die Schulleitung hat

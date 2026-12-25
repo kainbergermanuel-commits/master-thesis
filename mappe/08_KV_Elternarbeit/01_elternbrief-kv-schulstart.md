@@ -64,7 +64,7 @@ fristgerecht. Dort wählen wir auch die Elternvertretung.
 
 ## Was noch kommt
 
-Ein eigenes Blatt zur App KlassenHub, über die die Klassenorganisation läuft, mit Ihren
+Ein eigenes Blatt zur App ClassHaven, über die die Klassenorganisation läuft, mit Ihren
 Zugangsdaten.
 
 Ich freue mich auf das Jahr mit Ihren Kindern.

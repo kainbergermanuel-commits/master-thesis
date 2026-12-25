@@ -9,7 +9,7 @@
 | Job | Was | Wie viele | Dauer |
 |---|---|---|---|
 | **Klassensprecher*in** | vertritt die Klasse, wird gew채hlt | 1 + 1 Stv. | Schuljahr |
-| **KlassenHub-Expert*in** | erste Hilfe bei App-Fragen | 2 | Semester |
+| **ClassHaven-Expert*in** | erste Hilfe bei App-Fragen | 2 | Semester |
 | **Zeitw채chter*in** | erinnert vor Stundenende an Material-Check | 2 | Monat |
 | **Willkommensdienst** | k체mmert sich um neue oder l채nger kranke Kinder | 2 | Semester |
 | **Energiedienst** | Licht, Fenster, Heizung | 2 | Monat |
@@ -36,7 +36,7 @@ tragen zu d체rfen, wirkt bei den Kindern am st채rksten, die man sonst nicht daf�
 |---|---|---|---|
 | Klassensprecher*in | | | |
 | Stellvertretung | | | |
-| KlassenHub-Expert*in | | | |
+| ClassHaven-Expert*in | | | |
 | Zeitw채chter*in | | | |
 | Willkommensdienst | | | |
 | Energiedienst | | | |

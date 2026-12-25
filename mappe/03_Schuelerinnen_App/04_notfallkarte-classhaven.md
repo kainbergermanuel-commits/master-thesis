@@ -1,4 +1,4 @@
-# Notfallkarte KlassenHub
+# Notfallkarte ClassHaven
 
 > **Status:** Entwurf 20.08.2026 · **Druck:** A5, laminiert, an die Pinnwand
 > **Ton:** so wenig Text wie möglich. Was hier steht, muss aus drei Metern lesbar sein.

@@ -27,7 +27,7 @@ gemäß § 63a des Schulunterrichtsgesetzes lade ich Sie zum Klassenforum ein.
 1. Begrüßung, Vorstellung, Erreichbarkeit
 2. Die Klasse: Abläufe, Umgang miteinander, Konsequenzen
 3. Was Sie zuhause tun können
-4. KlassenHub: Zwischenstand nach vier Wochen
+4. ClassHaven: Zwischenstand nach vier Wochen
 5. Wahl der Klassenelternvertretung und der Stellvertretung
 6. Organisatorisches: Klassenkasse, Ausflüge, Termine
 7. **Information über eine Masterarbeit** (freiwillige Teilnahme, eigener Punkt, kein

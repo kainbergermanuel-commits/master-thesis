@@ -1,9 +1,9 @@
-# Master-Thesis · KlassenHub
+# Master-Thesis · ClassHaven
 
 Öffentliche Arbeitsdokumentation für die Master-Thesis „Digitale Schulkommunikation
 als Entwicklungsfeld schulischer Leadership" (Hochschullehrgang Schulmanagement &
 Leadership, PH NÖ) – eine qualitative Untersuchung zur Erprobung der selbst
-entwickelten Schulklassen-App **KlassenHub**. KlassenHub selbst ist Untersuchungs­
+entwickelten Schulklassen-App **ClassHaven**. ClassHaven selbst ist Untersuchungs­
 gegenstand der Studie; die empirische Erprobung beginnt mit dem ersten
 Schulsemester ab September 2026.
 
@@ -28,8 +28,8 @@ liegen separat im lokalen Arbeitsordner und werden nicht 1:1 hierher
 
 **Fachgespräche:** erstes am 03.08.2026 (Explikation), Exposé-Besprechung am 17.08.2026.
 
-**Zum Namen:** Die App heißt seit September 2026 **ClassHaven**, vorher **KlassenHub**. Ältere
-Dokumente verwenden den alten Namen; die Startseite erklärt das.
+**Zum Namen:** Die App heißt seit September 2026 **ClassHaven**, vorher **KlassenHub**.
+Die Dokumente hier verwenden durchgehend den neuen Namen. Nur das Code-Repo der App heißt noch `Klassenhub`.
 
 ### Wo was steht
 
@@ -125,7 +125,7 @@ Seiten hinweg konsistent.
 
 Farb-Tokens, Typografie-Paarung (Bricolage Grotesque / Hanken Grotesque) und
 die Komponenten-Bausteine (Topbar, Hero, Chips, Karten, Tabellen, Timeline,
-Phasen-Roadmap …) sind bewusst identisch zur KlassenHub-App gehalten – die
+Phasen-Roadmap …) sind bewusst identisch zur ClassHaven-App gehalten – die
 Thesis dokumentiert ein Produkt, dessen visuelle Sprache sie mitträgt. Beide
 Farbschemata (hell/dunkel) werden über CSS-Variablen bedient, sowohl über
 `prefers-color-scheme` als auch über ein manuelles `data-theme`-Attribut.

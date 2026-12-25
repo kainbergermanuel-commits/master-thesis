@@ -19,7 +19,7 @@
 
 **E-Mail für Schriftverkehr:** ________________________________
 
-**Bevorzugter Weg:** ☐ KlassenHub ☐ E-Mail ☐ Telefon ☐ Papier
+**Bevorzugter Weg:** ☐ ClassHaven ☐ E-Mail ☐ Telefon ☐ Papier
 
 ☐ Wir haben zuhause kein Gerät oder keinen stabilen Internetzugang.
 *(Dieses Kreuz bleibt bei mir. Es hat keine Folge außer der, dass Sie alles auch auf Papier

@@ -5,7 +5,7 @@
 
 ---
 
-**Masterarbeit von [[LEHRPERSON]] über die App KlassenHub**
+**Masterarbeit von [[LEHRPERSON]] über die App ClassHaven**
 
 Ich habe die Information gelesen oder sie wurde mir vorgelesen. Ich weiß, worum es geht.
 

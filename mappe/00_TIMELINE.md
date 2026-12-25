@@ -42,7 +42,7 @@ nicht nur lesen.
 | | **Strang A** (App, Klassenorganisation) | **Strang C** (Forschung) |
 |---|---|---|
 | Farbe | Akzentfarbe der App (Teal), sparsam | **keine Farbe**, reines Schwarzweiß |
-| Logo | KlassenHub-Zeichen im Kopf | **kein App-Logo.** Kopfzeile in Text, Bezug zur Pädagogischen Hochschule |
+| Logo | ClassHaven-Zeichen im Kopf | **kein App-Logo.** Kopfzeile in Text, Bezug zur Pädagogischen Hochschule |
 | Icons | erlaubt, freundlich | keine |
 | Ton der Typografie | einladend, größere Überschriften | nüchtern, ruhig, viel Weißraum |
 | Papier | normal weiß | normal weiß |
@@ -114,7 +114,7 @@ von 0/O und 1/l. Ein QR-Code auf die App-Adresse spart die halbe Fehlerquote.
 
 | Dokument | an wen | Übergabe | Form |
 |---|---|---|---|
-| `01/01_kollegenblatt-klassenhub.md` | 6 Lehrpersonen | Konferenz + Fächer | A4 beidseitig, Farbe, mit QR-Code |
+| `01/01_kollegenblatt-classhaven.md` | 6 Lehrpersonen | Konferenz + Fächer | A4 beidseitig, Farbe, mit QR-Code |
 | `01/02_sprechzettel-konferenzpunkt.md` | für mich | Konferenz | A4, 1 Blatt, in die Hand |
 | `01/03_teamblatt-kreis-a-routinen.md` | Fachlehrpersonen der 5. | Einzelgespräche | A4 einseitig |
 
@@ -146,7 +146,7 @@ Fächer legen, nicht erst in der Konferenz austeilen; wer es in der Hand hat, h�
 | `03/01_onboarding-tag1-5schulstufe.md` | für mich | Tag 1 | A4, im Tagesordner |
 | `03/02_staffelplan-einfuehrung-5schulstufe.md` | für mich | laufend | A4, im Vorbereitungsordner |
 | `03/03_onboarding-8-schulstufe.md` | für mich | W1 Englischstunde | A4 |
-| `03/04_notfallkarte-klassenhub.md` | Klasse | Pinnwand, Tag 1 | **A5, laminiert, Farbe** |
+| `03/04_notfallkarte-classhaven.md` | Klasse | Pinnwand, Tag 1 | **A5, laminiert, Farbe** |
 | `09/01_ablaufplan-erste-drei-tage.md` | für mich | Tag 1 bis 3 | A4, ausgedruckt, nicht am Handy |
 | `09/02_steckbrief-kind.md` | Kinder 5. Stufe | Tag 1 | A4, freundlich gestaltet |
 | `09/03_routinen-staffelplan-aushang.md` | für mich | laufend | A4 |
@@ -208,7 +208,7 @@ Fächer legen, nicht erst in der Konferenz austeilen; wer es in der Hand hat, h�
 | Wann | Was | Dokument | Weg | Frist |
 |---|---|---|---|---|
 | bis **Di 15.09.** | Einladung Klassenforum fertig | `08/02` | – | – |
-| **bis Do 17.09.** | Einladung **verschickt** | `08/02` | über KlassenHub **und** auf Papier | ⚠️ § 63a: zwei Wochen vor der Sitzung |
+| **bis Do 17.09.** | Einladung **verschickt** | `08/02` | über ClassHaven **und** auf Papier | ⚠️ § 63a: zwei Wochen vor der Sitzung |
 | W2 | Kontaktblätter zurück | `08/04` | einsammeln, versperrt ablegen | |
 | W2 | Mitteilungsheft und Termine live | `03/02` | mündlich, KV-Stunde | |
 | W2 | Team-Nachfrage vorbereiten | `01/03` | mündlich | |

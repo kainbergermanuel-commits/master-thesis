@@ -9,7 +9,7 @@
 Liebe Kollegin, lieber Kollege,
 
 wie im Kollegenblatt angekündigt: Ich schreibe eine Masterarbeit über die Einführung von
-KlassenHub. Hier ist die Anfrage dazu.
+ClassHaven. Hier ist die Anfrage dazu.
 
 **Das hat mit der Nutzung der App nichts zu tun.** Ob du teilnimmst oder nicht, ändert nichts
 daran, was in den Klassen läuft, und nichts zwischen uns.

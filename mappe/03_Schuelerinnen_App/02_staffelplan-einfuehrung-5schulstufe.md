@@ -13,9 +13,9 @@ zeigt nichts.
 | W2 | KV-Stunde | 15 min | Mitteilungsheft und Termine. Wer sieht was? Datenschutzseite gemeinsam öffnen | ☐ |
 | W2 | Tandem | 10 min | „Zeig es deinem Sitznachbarn." Wer es erklären kann, kann es | ☐ |
 | W3 | KV-Stunde | 10 min | Stundenplan, Dienste, Anwesenheit | ☐ |
-| W4 | Klassenjob | – | Zwei KlassenHub-Expert*innen werden bestellt | ☐ |
+| W4 | Klassenjob | – | Zwei ClassHaven-Expert*innen werden bestellt | ☐ |
 | W5 | KV-Stunde | 15 min | Abenteuer-Modul, mit dem Abgrenzungssatz | ☐ |
-| ab W2 | KlassenHub-Minute | 3 min/Woche | „Was hat diese Woche nicht funktioniert?" | läuft |
+| ab W2 | ClassHaven-Minute | 3 min/Woche | „Was hat diese Woche nicht funktioniert?" | läuft |
 
 ---
 

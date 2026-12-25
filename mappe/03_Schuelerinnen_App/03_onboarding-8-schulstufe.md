@@ -11,7 +11,7 @@
 **0–3 · Was und warum, ohne Umschweife**
 
 > „Wir verwenden in Englisch, Mathematik und Deutsch ab jetzt eine App für Hausübungen und
-> Termine. Sie heißt KlassenHub und ist an dieser Schule entstanden."
+> Termine. Sie heißt ClassHaven und ist an dieser Schule entstanden."
 
 **3–5 · Was NICHT über die App läuft**
 

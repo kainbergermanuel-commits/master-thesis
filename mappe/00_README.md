@@ -3,7 +3,7 @@
 **Angelegt:** 20.08.2026 · **58 Dokumente in elf Ordnern** · **Alles Entwurf.**
 
 Diese Mappe versammelt die praktischen Unterlagen für das Schuljahr [[SCHULJAHR]]: die Einführung
-von KlassenHub, die Forschungsteilnahme an der Masterarbeit und die Klassenvorstandsarbeit,
+von ClassHaven, die Forschungsteilnahme an der Masterarbeit und die Klassenvorstandsarbeit,
 einschließlich der Teile ohne App- und Forschungsbezug.
 
 **Sie ist bewusst als vollständige Sammlung angelegt, nicht als fertiges Werk.** Jedes Dokument
@@ -42,7 +42,7 @@ insbesondere nicht im selben Ordner wie die Abschriften.
 
 | Datei | Was | Bis wann |
 |---|---|---|
-| `01_kollegenblatt-klassenhub.md` | 1 Blatt beidseitig, die Anleitung fürs Kollegium | 31.08. |
+| `01_kollegenblatt-classhaven.md` | 1 Blatt beidseitig, die Anleitung fürs Kollegium | 31.08. |
 | `02_sprechzettel-konferenzpunkt.md` | 10 Minuten in der Konferenz, mit Antworten auf Rückfragen | 31.08. |
 | `03_teamblatt-kreis-a-routinen.md` | die drei beworbenen Routinen, ohne App-Bezug | 31.08. |
 
@@ -63,9 +63,9 @@ insbesondere nicht im selben Ordner wie die Abschriften.
 | `01_onboarding-tag1-5schulstufe.md` | Minutenplan, 15 Minuten, eine einzige Aufgabe | 04.09. |
 | `02_staffelplan-einfuehrung-5schulstufe.md` | ein Modul pro Woche, mit „wer sieht was" | 04.09. |
 | `03_onboarding-8-schulstufe.md` | 20 Minuten, plus Umgang mit spontanen Vergleichen | 04.09. |
-| `04_notfallkarte-klassenhub.md` | A5, laminiert, an die Pinnwand | 04.09. |
-| `05_klassenhub-minute.md` | 3 Minuten wöchentlich, mit Notizfeld | ab W2 |
-| `06_jobkarte-klassenhub-expertinnen.md` | Klassenjob, ab Woche 4 | W4 |
+| `04_notfallkarte-classhaven.md` | A5, laminiert, an die Pinnwand | 04.09. |
+| `05_classhaven-minute.md` | 3 Minuten wöchentlich, mit Notizfeld | ab W2 |
+| `06_jobkarte-classhaven-expertinnen.md` | Klassenjob, ab Woche 4 | W4 |
 
 ### 04 Forschung · Eltern · Strang C
 
@@ -171,7 +171,7 @@ Nach Häufigkeit:
 | `[[SCHULE]]` | 6 | Bezeichnung der Schule im Briefkopf |
 | `[[NEUTRALE_STELLE_KONTAKT]]` | 5 | Erreichbarkeit der neutralen Stelle |
 | `[[DATUM_KLASSENFORUM]]` | 5 | im Plan Do 01.10.2026 |
-| `[[APP_ADRESSE]]` | 5 | Adresse, unter der KlassenHub erreichbar ist |
+| `[[APP_ADRESSE]]` | 5 | Adresse, unter der ClassHaven erreichbar ist |
 | `[[BETREUUNG]]` | 4 | Name der Betreuungsperson |
 | `[[SCHULJAHR]]` | 3 | 2026/27 |
 | `[[KV_8]]` | 3 | Klassenvorstand der 8. Schulstufe |

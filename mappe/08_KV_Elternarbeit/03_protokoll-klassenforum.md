@@ -25,7 +25,7 @@ ____________________________________________________________________
 
 ____________________________________________________________________
 
-## 4 · KlassenHub, Zwischenstand
+## 4 · ClassHaven, Zwischenstand
 
 Angemeldete Familien: ______ von ______
 Genutzte Module: ____________________________________________
@@ -75,4 +75,4 @@ ____________________________________________________________________
 
 **Protokoll:** ____________________  **Datum:** ____________
 
-**Versendet am:** ____________ über: ☐ KlassenHub ☐ Papier ☐ beides
+**Versendet am:** ____________ über: ☐ ClassHaven ☐ Papier ☐ beides

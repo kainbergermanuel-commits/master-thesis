@@ -1,4 +1,4 @@
-# KlassenHub in der [[KLASSE_5]] und der [[KLASSE_8]]
+# ClassHaven in der [[KLASSE_5]] und der [[KLASSE_8]]
 
 > **Status:** Entwurf 20.08.2026 · **Strang A** (App, Schulorganisation) · **Druck:** 1 Blatt beidseitig
 > **Offen:** Screenshot für die Anmeldung fehlt · [[APP_ADRESSE]] eintragen
@@ -7,7 +7,7 @@
 
 ## Was das ist
 
-KlassenHub ist ab dem Schulstart die Klassenorganisation der **[[KLASSE_5]]**: Hausübungen,
+ClassHaven ist ab dem Schulstart die Klassenorganisation der **[[KLASSE_5]]**: Hausübungen,
 Mitteilungen, Termine, Stundenplan, Dienste und Abwesenheiten an einer Stelle. In der
 **[[KLASSE_8]]** läuft sie in Englisch, Mathematik und Deutsch, dort nur für Hausübungen,
 Erinnerungen und Termine.
@@ -47,7 +47,7 @@ Rückmeldepflicht.
 ## Häufige Fragen
 
 **Ein Kind hat das Passwort vergessen.**
-Sag es mir oder einer der beiden KlassenHub-Expert*innen der [[KLASSE_5]]. Zurücksetzen dauert
+Sag es mir oder einer der beiden ClassHaven-Expert*innen der [[KLASSE_5]]. Zurücksetzen dauert
 eine Minute.
 
 **Ein Kind hat kein Handy.**

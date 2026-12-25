@@ -9,7 +9,7 @@
 ## Worum es geht
 
 Ich schreibe eine Masterarbeit an der Pädagogischen Hochschule. Thema: **wie Lehrpersonen, Eltern
-und Schüler*innen die App KlassenHub im Alltag verwenden und was sie davon halten.**
+und Schüler*innen die App ClassHaven im Alltag verwenden und was sie davon halten.**
 
 Ich untersuche **nicht**, ob jemand mit der App bessere Noten bekommt. Es gibt keine Tests und
 keinen Vergleich zwischen Personen.

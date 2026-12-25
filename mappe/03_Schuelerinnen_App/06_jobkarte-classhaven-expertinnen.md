@@ -1,4 +1,4 @@
-# Klassenjob: KlassenHub-Expert*in
+# Klassenjob: ClassHaven-Expert*in
 
 > **Status:** Entwurf 20.08.2026 · **Wann:** ab Woche 4 · **Anzahl:** 2 Kinder · **Dauer:** ein Semester
 

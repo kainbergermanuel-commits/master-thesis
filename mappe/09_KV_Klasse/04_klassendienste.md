@@ -1,7 +1,7 @@
 # Klassendienste
 
 > **Status:** Entwurf 20.08.2026 · **Wann:** ab Woche 3
-> **Hinweis:** In der [[KLASSE_5]] übernimmt KlassenHub die wöchentliche Zuteilung automatisch und
+> **Hinweis:** In der [[KLASSE_5]] übernimmt ClassHaven die wöchentliche Zuteilung automatisch und
 > zufällig. Dieses Blatt ist der Papier-Rückfallweg und der Aushang für die Wand.
 
 ---

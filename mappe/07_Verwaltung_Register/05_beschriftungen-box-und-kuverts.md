@@ -35,7 +35,7 @@ ganzen Aufwand entwerten. Der Name steht **innen**, auf dem Formular.
 ```
 ┌───────────────────────────────────────────────┐
 │                                               │
-│   Masterarbeit KlassenHub                     │
+│   Masterarbeit ClassHaven                     │
 │   Unterlagen zur freiwilligen Teilnahme       │
 │                                               │
 │   Inhalt:                                     │

@@ -43,7 +43,7 @@ Stufe 1: ______ · Stufe 2: ______ · Stufe 3: ______ · Stufe 4: ______
 
 **Wer zieht Kreis A mit:** ____________________________________
 
-## KlassenHub
+## ClassHaven
 
 **Was diese Woche nicht funktioniert hat:**
 ____________________________________________
